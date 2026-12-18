@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "id": "test-usage-001",
-  "title": "测试公告",
+  "title": "使用提示",
   "message": "使用说明在右下角",
   "buttonText": "",
   "url": "",
