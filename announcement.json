@@ -1,10 +1,10 @@
 {
-  "enabled": false,
-  "id": "001",
-  "title": "塔科夫地图下载说明",
-  "message": "点击下方按钮，可以查看公开版本的更新说明和下载地址。",
-  "buttonText": "查看发布页",
-  "url": "https://github.com/Rorschacha/tarkov-map-releases/releases",
+  "enabled": true,
+  "id": "test-usage-001",
+  "title": "测试公告",
+  "message": "使用说明在右下角",
+  "buttonText": "",
+  "url": "",
   "minVersion": "",
   "beforeVersion": "",
   "expiresOn": ""
